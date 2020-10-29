@@ -1,5 +1,3 @@
-***
-
 Project: NostalgiaPPT Was Made Entirely From Scratch.
 
 ***
